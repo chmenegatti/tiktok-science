@@ -1930,5 +1930,11 @@
     "slot": 0,
     "tema": "Computacao Quantica",
     "assunto": "O emaranhamento quântico conecta partículas instantaneamente, desafiando a física clássica."
+  },
+  {
+    "data": "2026-11-30",
+    "slot": 1,
+    "tema": "Blockchain",
+    "assunto": "O Trilema da Blockchain: escolher entre segurança, descentralização e escalabilidade."
   }
 ]
