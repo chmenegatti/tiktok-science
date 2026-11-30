@@ -1924,5 +1924,11 @@
     "slot": 1,
     "tema": "Seguranca Cibernetica",
     "assunto": "Ataques de cadeia de suprimentos em software legítimo"
+  },
+  {
+    "data": "2026-11-30",
+    "slot": 0,
+    "tema": "Computacao Quantica",
+    "assunto": "O emaranhamento quântico conecta partículas instantaneamente, desafiando a física clássica."
   }
 ]
