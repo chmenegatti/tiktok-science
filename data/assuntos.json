@@ -1936,5 +1936,11 @@
     "slot": 1,
     "tema": "Blockchain",
     "assunto": "O Trilema da Blockchain: escolher entre segurança, descentralização e escalabilidade."
+  },
+  {
+    "data": "2026-12-01",
+    "slot": 0,
+    "tema": "Realidade Virtual",
+    "assunto": "A Realidade Virtual pode curar fobias e TEPT ao recriar traumas em ambiente seguro."
   }
 ]
