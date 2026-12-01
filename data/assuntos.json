@@ -1942,5 +1942,11 @@
     "slot": 0,
     "tema": "Realidade Virtual",
     "assunto": "A Realidade Virtual pode curar fobias e TEPT ao recriar traumas em ambiente seguro."
+  },
+  {
+    "data": "2026-12-01",
+    "slot": 1,
+    "tema": "Realidade Aumentada",
+    "assunto": "A Realidade Aumentada pode criar ilusões sociais que parecem totalmente reais."
   }
 ]
