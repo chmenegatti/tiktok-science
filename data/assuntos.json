@@ -1990,5 +1990,11 @@
     "slot": 1,
     "tema": "Oceanografia",
     "assunto": "O oceano possui ondas gigantes invisíveis que viajam quilômetros abaixo da superfície"
+  },
+  {
+    "data": "2026-12-06",
+    "slot": 0,
+    "tema": "Genetica",
+    "assunto": "Transplantes de órgãos entre espécies cruzadas (xenotransplantes)"
   }
 ]
