@@ -2038,5 +2038,11 @@
     "slot": 1,
     "tema": "Matematica",
     "assunto": "A contraintuitiva quantidade de dobras necessárias em um papel para alcançar a Lua"
+  },
+  {
+    "data": "2026-12-10",
+    "slot": 0,
+    "tema": "Estatistica",
+    "assunto": "A ilusão do sucesso e o viés estatístico de sobrevivência em dados"
   }
 ]
