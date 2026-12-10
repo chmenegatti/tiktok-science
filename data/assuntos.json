@@ -2044,5 +2044,11 @@
     "slot": 0,
     "tema": "Estatistica",
     "assunto": "A ilusão do sucesso e o viés estatístico de sobrevivência em dados"
+  },
+  {
+    "data": "2026-12-10",
+    "slot": 1,
+    "tema": "Ciencia da Computacao",
+    "assunto": "O problema da base de dados e os bugs invisíveis causados por fuso horário"
   }
 ]
