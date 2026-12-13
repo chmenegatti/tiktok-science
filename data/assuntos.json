@@ -2080,5 +2080,11 @@
     "slot": 0,
     "tema": "Engenharia Eletrica",
     "assunto": "Linhas de alta tensão cantam notas musicais devido a vibrações por corona"
+  },
+  {
+    "data": "2026-12-13",
+    "slot": 1,
+    "tema": "Engenharia Mecanica",
+    "assunto": "Efeito de flambagem em colunas e vigas sob altas cargas compressivas"
   }
 ]
