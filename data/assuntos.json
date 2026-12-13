@@ -2074,5 +2074,11 @@
     "slot": 1,
     "tema": "Engenharia Aeroespacial",
     "assunto": "Velas solares usam luz para navegar no espaço sem combustível"
+  },
+  {
+    "data": "2026-12-13",
+    "slot": 0,
+    "tema": "Engenharia Eletrica",
+    "assunto": "Linhas de alta tensão cantam notas musicais devido a vibrações por corona"
   }
 ]
