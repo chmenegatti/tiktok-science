@@ -2104,5 +2104,11 @@
     "slot": 0,
     "tema": "Engenharia Biomedica",
     "assunto": "Tinta condutiva biocompátivel que repara circuitos cardíacos elétricos"
+  },
+  {
+    "data": "2026-12-15",
+    "slot": 1,
+    "tema": "Robotica",
+    "assunto": "Robôs cirúrgicos cirúrgicos realizam microcirurgias suturando vasos sanguíneos invisíveis a olho nu"
   }
 ]
