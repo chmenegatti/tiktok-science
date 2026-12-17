@@ -2128,5 +2128,11 @@
     "slot": 0,
     "tema": "Bioquimica",
     "assunto": "Enzimas digestivas do estômago que se auto-digeririam sem uma camada de muco protetor"
+  },
+  {
+    "data": "2026-12-17",
+    "slot": 1,
+    "tema": "Biofisica",
+    "assunto": "O estômago humano possui revestimento de muco espesso para evitar que suas próprias enzimas digestivas o digiram."
   }
 ]
