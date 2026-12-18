@@ -2134,5 +2134,11 @@
     "slot": 1,
     "tema": "Biofisica",
     "assunto": "O estômago humano possui revestimento de muco espesso para evitar que suas próprias enzimas digestivas o digiram."
+  },
+  {
+    "data": "2026-12-18",
+    "slot": 0,
+    "tema": "Biotecnologia",
+    "assunto": "Bactérias geneticamente modificadas que comem plástico em biorreatores industriais"
   }
 ]
