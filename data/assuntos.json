@@ -2188,5 +2188,11 @@
     "slot": 1,
     "tema": "Anatomia",
     "assunto": "O corpo humano produz tanta saliva ao longo da vida que encheria duas piscinas olímpicas"
+  },
+  {
+    "data": "2026-12-24",
+    "slot": 0,
+    "tema": "Embriologia",
+    "assunto": "O desenvolvimento embrionário humano passa por uma fase com cauda real"
   }
 ]
