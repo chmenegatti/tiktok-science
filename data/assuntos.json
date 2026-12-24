@@ -2194,5 +2194,11 @@
     "slot": 0,
     "tema": "Embriologia",
     "assunto": "O desenvolvimento embrionário humano passa por uma fase com cauda real"
+  },
+  {
+    "data": "2026-12-24",
+    "slot": 1,
+    "tema": "Citologia",
+    "assunto": "Células do estômago produzem uma nova camada de muco a cada poucos dias para evitar autofagia."
   }
 ]
