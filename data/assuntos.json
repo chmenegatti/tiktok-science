@@ -2200,5 +2200,11 @@
     "slot": 1,
     "tema": "Citologia",
     "assunto": "Células do estômago produzem uma nova camada de muco a cada poucos dias para evitar autofagia."
+  },
+  {
+    "data": "2026-12-25",
+    "slot": 0,
+    "tema": "Histologia",
+    "assunto": "A pele humana se regenera totalmente substituindo todas as suas células superficiais a cada mês."
   }
 ]
