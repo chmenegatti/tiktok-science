@@ -2218,5 +2218,11 @@
     "slot": 1,
     "tema": "Psicologia",
     "assunto": "O cérebro gera uma ilusão de livre-arbítrio com decisões tomadas milissegundos antes da consciência."
+  },
+  {
+    "data": "2026-12-30",
+    "slot": 0,
+    "tema": "Neuropsicologia",
+    "assunto": "A amnésia retrógrada e a surpreendente rigidez da memória de longo prazo após danos cerebrais."
   }
 ]
