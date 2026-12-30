@@ -2224,5 +2224,11 @@
     "slot": 0,
     "tema": "Neuropsicologia",
     "assunto": "A amnésia retrógrada e a surpreendente rigidez da memória de longo prazo após danos cerebrais."
+  },
+  {
+    "data": "2026-12-30",
+    "slot": 1,
+    "tema": "Psiquiatria",
+    "assunto": "A Síndrome de Cotard faz a pessoa acreditar que está morta ou que seus órgãos apodreceram."
   }
 ]
