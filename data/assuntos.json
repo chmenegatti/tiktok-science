@@ -2230,5 +2230,11 @@
     "slot": 1,
     "tema": "Psiquiatria",
     "assunto": "A Síndrome de Cotard faz a pessoa acreditar que está morta ou que seus órgãos apodreceram."
+  },
+  {
+    "data": "2026-12-31",
+    "slot": 0,
+    "tema": "Psicanalise",
+    "assunto": "A amnésia infantil impede que adultos lembrem dos primeiros anos de vida"
   }
 ]
