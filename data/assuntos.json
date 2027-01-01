@@ -2242,5 +2242,11 @@
     "slot": 1,
     "tema": "Ciencias Cognitivas",
     "assunto": "O cérebro atrasa a percepção visual consciente para sincronizar perfeitamente com o som"
+  },
+  {
+    "data": "2027-01-01",
+    "slot": 0,
+    "tema": "Quimica",
+    "assunto": "O vidro não é um sólido perfeito, mas sim um líquido super-resfriado de fluxo extremamente lento"
   }
 ]
