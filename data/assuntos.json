@@ -2248,5 +2248,11 @@
     "slot": 0,
     "tema": "Quimica",
     "assunto": "O vidro não é um sólido perfeito, mas sim um líquido super-resfriado de fluxo extremamente lento"
+  },
+  {
+    "data": "2027-01-01",
+    "slot": 1,
+    "tema": "Fisica",
+    "assunto": "Estrelas mortas chamadas pulsares giram a velocidades vertiginosas emitindo feixes de radiação"
   }
 ]
